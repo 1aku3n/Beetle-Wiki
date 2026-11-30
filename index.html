@@ -46,4 +46,16 @@ function noticeEdit(n=null){if(!isManager())return;let p=paper(n?'공지 수정'
 
 async function revisions(type,id){let p=paper('문서 정정 이력');for(let r of await run(db.rpc('admin_list_revisions',{p_document_type:type,p_document_id:id}))){p.append(E('p',r.created_at+' · '+r.action),E('pre',JSON.stringify(r.new_data,null,2)));if(r.new_data)p.append(B('이 버전 복구',async()=>{if(confirm('이전 내용으로 복구할까요?'))await run(db.rpc('admin_restore_revision',{p_revision_id:r.id}));await revisions(type,id)}))}}
 for(let [t,k] of [['책상','home'],['탐정','detective'],['용의자','suspect'],['사건','cases'],['제보','reports'],['개인 서류철','saved'],['관리실','admin']]){let b=B(t,()=>k==='home'?home():k==='admin'?admin():list(k));if(k==='admin'){b.id='adminNav';b.hidden=true;}$('nav').append(b)};$('nav').append(B('공지함',notices),B('공동 작성 초대함',invitations),B('환경 설정',preferences));function logs(){try{return JSON.parse(localStorage.getItem('bw_logs'))||[]}catch{return []}}$('search').onclick=guard(async()=>{let q=$('q').value.trim();if(!q)return;if(localStorage.getItem('bw_tracking')!=='off')localStorage.setItem('bw_logs',JSON.stringify([q,...logs().filter(x=>x!==q)].slice(0,30)));await list('search',q)});$('history').onclick=guard(()=>{let p=paper('자료 조회 일지');p.append(B('기록 파기',async()=>{if(!confirm('이 브라우저의 조회 일지를 파기할까요?'))return;localStorage.removeItem('bw_logs');sound('shred');p.classList.add('shredding');if(motion())await new Promise(r=>setTimeout(r,2000));$('history').click()}),B(localStorage.getItem('bw_tracking')==='off'?'기록 켜기':'기록 끄기',()=>{localStorage.setItem('bw_tracking',localStorage.getItem('bw_tracking')==='off'?'on':'off');$('history').click()}));for(let q of logs())p.append(B(q,()=>{$('q').value=q;$('search').click()}))});guard(async()=>{await refresh();home()})();
+const testButton = B('V0.7 인증 테스트', async () => {
+  if (!isManager()) {
+    throw Error('관리자 전용 테스트입니다.');
+  }
+  const { data, error } = await db.functions.invoke(
+    'dynamic-handler',
+    { body: { action: 'test' } }
+  );
+  if (error) throw error;
+  $('msg').textContent = JSON.stringify(data);
+});
+$('nav').append(testButton);
 </script></body></html>
