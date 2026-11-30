@@ -1,14 +1,13 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BEETLE WIKI</title><style>*{box-sizing:border-box}body{margin:0;color:#493729;font:16px Georgia,'Batang',serif;background:repeating-linear-gradient(2deg,#493427 0px,#50392a 24px,#39291f 26px,#493427 29px)}main{max-width:1000px;margin:auto;padding:24px}header,.paper{position:relative;background:#f6ecd7;background-image:radial-gradient(ellipse at 90% 90%,#b38c4022,transparent 40%);padding:26px;box-shadow:5px 8px 15px #0005;border:1px solid #bba17b;margin:16px 0}header{text-align:center}h1{font-size:clamp(30px,7vw,60px);letter-spacing:.08em;margin:12px 0}small{letter-spacing:.12em;color:#816d53}button,input,select,textarea{font:inherit;color:inherit;border:1px solid #ad9878;background:#fff8e9;padding:10px;border-radius:3px}button{cursor:pointer}button:hover{background:#e7d4b0}nav{display:flex;gap:8px;flex-wrap:wrap} .folders{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:22px;margin:30px 0}.folder{position:relative;background:#c9ae80;padding:28px 12px 16px;min-height:130px;box-shadow:4px 6px 9px #0005;text-align:center;transform:rotate(-2deg)}.folder:nth-child(even){transform:rotate(2deg)}.folder:before{content:'';position:absolute;top:-12px;left:0;width:45%;height:15px;background:#c9ae80;border-radius:6px 8px 0 0}.folder span{display:block;background:#f7edd7;padding:14px}.clip{position:absolute;left:18px;top:-9px;width:16px;height:52px;border:3px solid #99978d;border-radius:10px;transform:rotate(-12deg);box-shadow:1px 1px 2px #0005;pointer-events:none}.stamp{display:inline-block;color:#9d4236;border:3px double #9d4236;padding:6px 12px;transform:rotate(-8deg);font-weight:bold;letter-spacing:2px}.finger{float:right;width:60px;height:80px;opacity:.22;transform:rotate(20deg);border-radius:50%;background:repeating-radial-gradient(ellipse at 50% 55%,#493729 0 1px,transparent 2px 5px)}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.row input{flex:1;min-width:120px}.entry{border-bottom:1px solid #c9b99d;padding:14px 0;display:flex;gap:12px;align-items:center}.entry button:first-child{flex:1;text-align:left}label{display:block;margin:12px 0}label input,label textarea,label select{display:block;width:100%;margin-top:5px}textarea{min-height:110px}p{line-height:1.7;white-space:pre-wrap}footer{color:#e9d8b9;text-align:center;font-size:12px} @media(max-width:500px){main{padding:12px}.paper,header{padding:18px}.folders{gap:18px}} img{max-width:100%;max-height:420px}button{margin:3px}input,textarea,select{max-width:100%}#msg{color:#963f36;overflow-wrap:anywhere}.director{border:3px double #a58945}.director-seal{color:#856323;border-color:#856323}.admin-record{border-bottom:1px solid #c9b99d;padding:12px 0;overflow-wrap:anywhere}.admin-record small{display:block;letter-spacing:0}pre{white-space:pre-wrap;overflow-wrap:anywhere}button[hidden]{display:none}
 body{background-color:#39271e} .paper{background-image:radial-gradient(ellipse at 90% 90%,#b38c4022,transparent 40%),repeating-linear-gradient(0deg,#a98b5410 0 1px,transparent 1px 5px)} #view .paper{animation:pageIn 1s ease-out} @keyframes pageIn{from{opacity:0;transform:translateY(12px) rotate(-.6deg)}to{opacity:1;transform:none}} .folder{perspective:600px;transition:transform .2s}.folder span{transition:transform 1.1s;transform-origin:bottom}.folder.opening span{transform:rotateX(-55deg) translateY(-12px)} .stamp{animation:stampIn .8s .55s both}@keyframes stampIn{from{opacity:0;scale:1.8}to{opacity:1;scale:1}} .record{padding-top:35px}.record h2{font-size:clamp(18px,4vw,28px);margin:8px 40px 16px 0;border-bottom:1px solid #bba17b;padding-bottom:12px}.record h1{font-size:clamp(23px,5vw,42px);letter-spacing:0;margin:0 0 5px;overflow-wrap:anywhere}.record-head{display:grid;grid-template-columns:minmax(0, 42%) minmax(0,1fr);gap:20px;align-items:start;margin:18px 0}.portrait{background:#e9dcc2;border:1px solid #bba17b;padding:8px;box-shadow:2px 3px 5px #49372922;text-align:center}.portrait img{width:100%;height:auto;max-height:420px;object-fit:contain}.portrait-empty{min-height:150px;display:grid;place-items:center;color:#816d53}.record-info dl{margin:12px 0}.record-info dl div{display:grid;grid-template-columns:4em 1fr;gap:6px;border-bottom:1px dotted #bba17b;padding:6px 0;font-size:14px}.record-info dt{color:#816d53}.record-info dd{margin:0;overflow-wrap:anywhere}.record-section{border-top:1px solid #bba17b;padding:12px 0}.record-section h3{font-size:16px;margin:0;color:#745337}.record-section p{margin:8px 0;overflow-wrap:anywhere}.ribbon{position:absolute;right:22px;top:-7px;width:27px;height:65px;background:linear-gradient(90deg,#79252e,#a63b43 25%,#962f39 80%,#6e2028);clip-path:polygon(0 0,100% 0,100% 100%,50% 82%,0 100%);filter:drop-shadow(2px 3px 2px #0005);animation:ribbonIn 1s ease-out}@keyframes ribbonIn{from{transform:translateY(-25px);opacity:0}to{transform:none;opacity:1}}.memo{background:#f3e1a9;padding:16px;margin:18px 0;box-shadow:2px 3px 5px #0002}.memo h3{margin:0}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px}.image-button{padding:0;background:transparent;border:0;width:100%;margin:0}.image-button img{display:block;margin:auto;object-fit:contain}.gallery img{max-height:200px}.lightbox{max-width:95vw;max-height:95vh;background:#2b211b;color:#fff;border:1px solid #bba17b;padding:12px}.lightbox::backdrop{background:#000b}.lightbox img{display:block;max-width:85vw;max-height:78vh;object-fit:contain}.lightbox button{display:block;margin-left:auto}.suspect-record{border-top:5px solid #963f36}.record-tools{border-top:1px solid #bba17b;padding-top:12px}.shredding{animation:shred 2s forwards}@keyframes shred{to{opacity:0;transform:translateY(30px) scaleY(.2);clip-path:polygon(0 0,100% 0,100% 100%,90% 70%,80% 100%,70% 70%,60% 100%,50% 70%,40% 100%,30% 70%,20% 100%,10% 70%,0 100%)}} .type-title{animation:titleReveal 1.5s steps(14,end)}@keyframes titleReveal{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}html.no-motion *{animation:none!important;transition:none!important}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}@media(max-width:500px){.record-head{gap:10px}.record-info dl div{grid-template-columns:3em 1fr;font-size:13px}.record .stamp{font-size:10px;padding:4px;letter-spacing:.5px}.record{padding:18px}.ribbon{right:12px;width:22px;height:48px}}
-</style></head><body><main><header><i class="clip"></i><small>CENTRAL INVESTIGATION ARCHIVES</small><h1>BEETLE WIKI</h1>비틀 패러독스 통합 기록 보관소<hr><nav id="nav"></nav></header><section class="paper"><div id="account"></div><div class="row"><input id="q" placeholder="자료 조회"><button id="search">조회</button><button id="history">조회 일지</button></div><p id="msg" role="status"></p></section><div id="view"></div><footer>BEETLE WIKI V0.7 · TEST BUILD</footer></main><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script>
+</style></head><body><main><header><i class="clip"></i><small>CENTRAL INVESTIGATION ARCHIVES</small><h1>BEETLE WIKI</h1>비틀 패러독스 통합 기록 보관소<hr><nav id="nav"></nav></header><section class="paper"><div id="account"></div><div class="row"><input id="q" placeholder="자료 조회"><button id="search">조회</button><button id="history">조회 일지</button></div><p id="msg" role="status"></p></section><div id="view"></div><footer>BEETLE WIKI V0.6 · TEST BUILD</footer></main><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script>
 const db=supabase.createClient('https://syprnhifnvhkujosjxsy.supabase.co','sb_publishable_YdJlLDMO7mQN0dn_qkOSJA_aHAsWrmi');
 const $=id=>document.getElementById(id), E=(tag,t)=>{let e=document.createElement(tag);if(t!=null)e.textContent=t;return e};let user=null,account=null,settings={},docs=[],saved=[];const names={characters:'인물 기록부',cases:'사건 기록서',reports:'사건 제보서'};const run=async q=>{let {data,error}=await q;if(error)throw Error(error.message);return data};const guard=f=>async(...a)=>{try{$('msg').textContent='';await f(...a)}catch(e){$('msg').textContent=e.message}};function B(t,f){let b=E('button',t);b.type='button';b.onclick=guard(f);return b}function paper(t){let p=E('section');p.className='paper';p.append(E('h2',t));$('view').replaceChildren(p);return p}function form(p,fields,submit){let f=E('form');for(let [k,t,v='',opts] of fields){let l=E('label',t),i=E(Array.isArray(opts)?'select':opts==='textarea'?'textarea':'input');i.name=k;if(Array.isArray(opts))for(let o of opts)i.append(Array.isArray(o)?new Option(o[1],o[0]):new Option(o,o));else if(opts)i.type=opts;i.value=v??'';l.append(i);f.append(l)}let b=E('button','기록 보관');b.type='submit';f.append(b);f.onsubmit=guard(async e=>{e.preventDefault();b.disabled=true;try{await submit(Object.fromEntries(new FormData(f)))}finally{b.disabled=false}});p.append(f)}
-async function refresh(){let s=await run(db.auth.getSession());user=s.session?.user||null;account=user?(await run(db.from('accounts').select('*').eq('id',user.id).maybeSingle())):null;$('adminNav').hidden=!isManager();settings=await run(db.from('settings').select('*').eq('id',1).single());$('account').replaceChildren(E('p',account?account.owner_name+' · '+(roleNames[account.role]||account.role):'방문자'),...(user?[B('내 계정 설정',accountSettings),B('로그아웃',async()=>{await run(db.auth.signOut());await refresh();home()})]:[B('개인 코드 로그인',codeLogin),B('회원가입 안내',signupGuide)]));}
+async function refresh(){let s=await run(db.auth.getSession());user=s.session?.user||null;account=user?(await run(db.from('accounts').select('*').eq('id',user.id).maybeSingle())):null;$('adminNav').hidden=!isManager();settings=await run(db.from('settings').select('*').eq('id',1).single());$('account').replaceChildren(E('p',account?account.owner_name+' · '+(roleNames[account.role]||account.role):'방문자'),...(user?[B('내 계정 설정',accountSettings),B('로그아웃',async()=>{await run(db.auth.signOut());await refresh();home()})]:[B('로그인',()=>auth(false)),B('회원가입',()=>auth(true))]));}
 const roleNames={admin:'최고 관리자',manager:'운영 관리자',detective:'탐정',suspect:'용의자',pending:'승인 대기'};
 const isManager=()=>['admin','manager'].includes(account?.role);
 function accountSettings(){if(!account)return;let p=paper('내 계정 설정');p.append(E('p','현재 권한 : '+roleNames[account.role]));form(p,[['owner_name','오너 닉네임',account.owner_name]],async v=>{let n=v.owner_name.trim();if(!n||n.length>40)throw Error('닉네임은 1~40자로 입력하세요.');await run(db.from('accounts').update({owner_name:n}).eq('id',user.id).select('id').single());await refresh();accountSettings();$('msg').textContent='닉네임 변경 완료';});}
-function auth(){return codeLogin()}
-function signupGuide(){let p=paper('신규 계정 등록');p.append(E('p','운영진에게 개인 코드를 요청하세요. 발급받은 코드로 최초 로그인하면 계정을 이용할 수 있습니다.'),B('개인 코드 로그인',codeLogin));}
+function auth(signup){let p=paper(signup?'신규 계정 등록':'기록 보관소 로그인');form(p,[...(signup?[['owner_name','오너 닉네임']]:[]),['email','이메일','','email'],['password','비밀번호','','password']],async v=>{if(signup){await run(db.auth.signUp({email:v.email,password:v.password,options:{data:{owner_name:v.owner_name},emailRedirectTo:location.origin+location.pathname}}));$('msg').textContent='가입 요청 완료. 이메일 인증이 필요할 수 있습니다.'}else await run(db.auth.signInWithPassword({email:v.email,password:v.password}));await refresh();home()})}
 function home(){let p=paper('중앙 기록 보관소');p.append(E('p',settings.announcement||''),B('중앙 공지함',notices));let stamp=E('span',settings.site_mode==='official'?'OFFICIAL':'UNDER REVIEW');stamp.className='stamp';p.append(stamp);let g=E('div');g.className='folders';for(let [t,k] of [['탐정 명부','detective'],['요주의 인물','suspect'],['사건 기록부','cases'],['사건 제보함','reports'],['개인 서류철','saved']]){let b=B('',async()=>{sound('folder');b.disabled=true;b.classList.add('opening');if(motion())await new Promise(r=>setTimeout(r,1200));await list(k)});b.className='folder';b.append(E('span',t));g.append(b)}$('view').append(g)}
 async function load(){let c=await run(db.from('characters').select('*')),a=await run(db.from('cases').select('*')),r=[];if(user){r=await run(db.from('reports').select('*'));if(['admin','manager','detective'].includes(account?.role)){let other=await run(db.rpc('read_reports'));r=[...r,...other.filter(x=>!r.some(y=>y.id===x.id))]}}docs=[...c.map(x=>({...x,kind:'characters',title:x.name})),...a.map(x=>({...x,kind:'cases'})),...r.map(x=>({...x,kind:'reports'}))];saved=user?await run(db.from('bookmarks').select('*')):[]}
 const fk={characters:'character_id',cases:'case_id',reports:'report_id'};function mark(d){return saved.find(x=>x[fk[d.kind]]===d.id)}async function toggle(d){if(!user)return auth(false);let m=mark(d);if(m)await run(db.from('bookmarks').delete().eq('id',m.id));else await run(db.from('bookmarks').insert({owner_id:user.id,[fk[d.kind]]:d.id}));await load();await detail(d.id)}
@@ -30,7 +29,7 @@ let info=E('div');info.className='record-info';let title=E('h1',d.title);title.c
 if(d.kind==='cases')await caseTools(d,tools);if(user&&(d.owner_id===user.id||d.author_id===user.id)&&d.status!=='archived'){let i=E('input');i.type='file';i.accept='image/png,image/jpeg,image/webp,image/gif';tools.append(i,B('이미지 첨부',async()=>{let f=i.files[0];if(!f||f.size>10485760||!['image/png','image/jpeg','image/webp','image/gif'].includes(f.type))throw Error('10MB 이하 이미지 선택');let path=user.id+'/'+crypto.randomUUID();await run(db.storage.from('beetle-files').upload(path,f));try{await run(db.from('attachments').insert({uploader_id:user.id,[fk[d.kind]]:id,file_name:f.name,storage_path:path}))}catch(e){await db.storage.from('beetle-files').remove([path]);throw e}await detail(id)}))}}
 async function ownCharacters(det){let a=await run(db.from('characters').select('*').eq('owner_id',user.id).eq('status','approved'));return det?a.filter(x=>x.affiliation!=='용의자'):a}
 async function edit(k,d=null,group='detective'){let p=paper(names[k]+' 작성');let fields=k==='characters'?Object.entries({name:'이름',english_name:'영문명',species:'종족',age:'나이',gender:'성별',height:'신장(cm)',appearance:'외형',personality:'성격',abilities:'능력',background:'공개 서사',motivation:'동기',notes:'신분 및 특이사항 (선택)' }).map(([a,b])=>[a,b,d?.[a],['appearance','personality','abilities','background','motivation','notes'].includes(a)?'textarea':a==='height'?'number':undefined]):Object.entries({title:'제목',location:'장소',incident_date:'발생일',category:'분류',...(k==='cases'?{summary:'개요'}:{}),content:'내용',...(k==='cases'?{evidence:'증거',conclusion:'결론'}:{})}).map(([a,b])=>[a,b,d?.[a],['content','summary','evidence','conclusion'].includes(a)?'textarea':undefined]);if(k==='characters'&&!d)fields.push(['affiliation','소속',group==='suspect'?'용의자':'제넥스',['제넥스','첸시','용의자']]);let chars=[];if(k!=='characters'&&!d){chars=await ownCharacters(k==='cases');if(!chars.length){p.append(E('p','승인된 캐릭터가 필요합니다.'));return}fields.push(['character_choice','작성 캐릭터',chars[0].id,chars.map(x=>[x.id,x.name+' ('+x.affiliation+')'])])}if(k==='reports')fields.push(['anonymous','익명 여부','아니오',['아니오','예']]);if(k==='cases'&&d)fields.push(['status','상태',d.status,['open','investigating','closed']]);p.append(E('p','공개 설정만 작성하세요. 실제 개인정보 및 비공개 설정은 입력하지 마세요. 제보 내용은 사건 채택 시 공개됩니다.'));form(p,fields,async v=>{if(k==='characters'){v.height=v.height?Number(v.height):null;if(!d)v.owner_id=user.id}else if(!d){v.author_id=user.id;v.character_id=v.character_choice;delete v.character_choice;if(k==='reports'){v.is_anonymous=v.anonymous==='예';delete v.anonymous}}let id=d?.id;if(d)await run(db.from(k).update(v).eq('id',id).select('id').single());else{id=(await run(db.from(k).insert(v).select('id').single())).id}await load();await detail(id)})}
-async function admin(){if(!isManager())throw Error('관리자 전용 메뉴입니다.');let p=paper('중앙 기록 관리실');p.append(E('p',roleNames[account.role]));if(account.role==='admin')p.append(B('개인 코드 발급',issueCode));p.append(E('h3','운영 설정'));form(p,[['mode','운영 상태',settings.site_mode,['beta','official']],['announcement','공지',settings.announcement,'textarea']],async v=>{await run(db.rpc('admin_set_site_mode',{p_mode:v.mode,p_announcement:v.announcement}));await refresh();await admin()});
+async function admin(){if(!isManager())throw Error('관리자 전용 메뉴입니다.');let p=paper('중앙 기록 관리실');p.append(E('p',roleNames[account.role]));p.append(E('h3','운영 설정'));form(p,[['mode','운영 상태',settings.site_mode,['beta','official']],['announcement','공지',settings.announcement,'textarea']],async v=>{await run(db.rpc('admin_set_site_mode',{p_mode:v.mode,p_announcement:v.announcement}));await refresh();await admin()});
 p.append(E('h3','회원 권한 관리'));for(let a of await run(db.rpc('admin_list_accounts'))){let r=E('div');r.className='admin-record';r.append(E('p',a.owner_name+' · '+roleNames[a.role]),E('small','계정 ID: '+a.id));if(a.role!=='admin'&&(a.role!=='manager'||account.role==='admin')){let roles=['pending','detective','suspect',...(account.role==='admin'?['manager']:[])];let sel=E('select');for(let role of roles)sel.append(new Option(roleNames[role],role));sel.value=a.role;r.append(sel,B('권한 변경',async()=>{if(!confirm(a.owner_name+'님의 권한을 '+roleNames[sel.value]+'(으)로 변경할까요?'))return;if(!await run(db.rpc('admin_set_role',{p_account_id:a.id,p_role:sel.value})))throw Error('권한 변경이 거부되었습니다.');await admin()}));}p.append(r)}
 p.append(E('h3','인물 승인 및 사무소장 관리'));for(let d of await run(db.rpc('admin_list_characters'))){let r=E('div');r.className='admin-record';r.append(E('p',d.name+' · '+d.affiliation+' · '+(statusNames[d.status]||d.status)+(d.is_director?' · 사무소장':'')));for(let st of ['pending','approved','archived'])r.append(B(({pending:'승인 대기',approved:'승인',archived:'보관'})[st],async()=>{if(!confirm('인물 상태를 변경할까요?'))return;if(!await run(db.rpc('admin_set_character_status',{p_character_id:d.id,p_status:st})))throw Error('변경 실패');await admin()}));if(d.status==='approved'&&['제넥스','첸시'].includes(d.affiliation))r.append(B(d.is_director?'사무소장 해제':'사무소장 지정',async()=>{if(!confirm('사무소장 지정을 변경할까요?'))return;if(!await run(db.rpc('admin_set_director',{p_character_id:d.id,p_is_director:!d.is_director})))throw Error('변경 실패');await admin()}));r.append(B('정정 이력',()=>revisions('character',d.id)));p.append(r)}
 p.append(E('h3','사건 및 제보 관리'));await load();for(let d of docs.filter(x=>x.kind!=='characters')){let type=d.kind==='cases'?'case':'report',r=E('div');r.className='admin-record';r.append(E('p',d.title+' · '+(statusNames[d.status]||d.status)),B('보관',async()=>{if(!confirm('문서를 보관 처리할까요?'))return;if(!await run(db.rpc('admin_archive_document',{p_type:type,p_id:d.id})))throw Error('보관 실패');await admin()}),B('정정 이력',()=>revisions(type,d.id)));if(d.kind==='cases')r.append(B(d.is_official?'공식 지정 해제':'공식 사건 지정',()=>setOfficial(d,admin)));p.append(r)}}
@@ -47,31 +46,71 @@ function noticeEdit(n=null){if(!isManager())return;let p=paper(n?'공지 수정'
 
 async function revisions(type,id){let p=paper('문서 정정 이력');for(let r of await run(db.rpc('admin_list_revisions',{p_document_type:type,p_document_id:id}))){p.append(E('p',r.created_at+' · '+r.action),E('pre',JSON.stringify(r.new_data,null,2)));if(r.new_data)p.append(B('이 버전 복구',async()=>{if(confirm('이전 내용으로 복구할까요?'))await run(db.rpc('admin_restore_revision',{p_revision_id:r.id}));await revisions(type,id)}))}}
 for(let [t,k] of [['책상','home'],['탐정','detective'],['용의자','suspect'],['사건','cases'],['제보','reports'],['개인 서류철','saved'],['관리실','admin']]){let b=B(t,()=>k==='home'?home():k==='admin'?admin():list(k));if(k==='admin'){b.id='adminNav';b.hidden=true;}$('nav').append(b)};$('nav').append(B('공지함',notices),B('공동 작성 초대함',invitations),B('환경 설정',preferences));function logs(){try{return JSON.parse(localStorage.getItem('bw_logs'))||[]}catch{return []}}$('search').onclick=guard(async()=>{let q=$('q').value.trim();if(!q)return;if(localStorage.getItem('bw_tracking')!=='off')localStorage.setItem('bw_logs',JSON.stringify([q,...logs().filter(x=>x!==q)].slice(0,30)));await list('search',q)});$('history').onclick=guard(()=>{let p=paper('자료 조회 일지');p.append(B('기록 파기',async()=>{if(!confirm('이 브라우저의 조회 일지를 파기할까요?'))return;localStorage.removeItem('bw_logs');sound('shred');p.classList.add('shredding');if(motion())await new Promise(r=>setTimeout(r,2000));$('history').click()}),B(localStorage.getItem('bw_tracking')==='off'?'기록 켜기':'기록 끄기',()=>{localStorage.setItem('bw_tracking',localStorage.getItem('bw_tracking')==='off'?'on':'off');$('history').click()}));for(let q of logs())p.append(B(q,()=>{$('q').value=q;$('search').click()}))});guard(async()=>{await refresh();home()})();
+const testButton = B('V0.7 인증 테스트', async () => {
+  if (!isManager()) {
+    throw Error('관리자 전용 테스트입니다.');
+  }
+  const { data, error } = await db.functions.invoke(
+    'dynamic-handler',
+    { body: { action: 'test' } }
+  );
+  if (error) throw error;
+  $('msg').textContent = JSON.stringify(data);
+});
+$('nav').append(testButton);
+async function issueMemberCode(){
+  if(account?.role!=='admin')return;
+  let p=paper('개인 인증 코드 발급');
+  form(p,[
+    ['owner_name','오너 닉네임'],
+    ['role','회원 권한','detective',[
+      ['detective','탐정'],
+      ['suspect','용의자'],
+      ['pending','승인 대기']
+    ]]
+  ],async v=>{
+    let {data,error}=await db.functions.invoke(
+      'dynamic-handler',
+      {body:{action:'issue_code',...v}}
+    );
+    if(error)throw error;
+    if(!data?.code)throw Error('발급 실패');
+    p.replaceChildren(
+      E('h2','인증 코드 발급 완료'),
+      E('p',data.owner_name),
+      E('pre',data.code),
+      B('코드 복사',async()=>{
+        await navigator.clipboard.writeText(data.code);
+        $('msg').textContent='복사 완료';
+      }),
+      E('p','개인적으로 전달하세요. 비밀번호와 동일한 정보입니다.'),
+      B('추가 발급',issueMemberCode)
+    );
+  });
+}
+
 function codeLogin(){
-  const p=paper('개인 코드 로그인');
-  p.append(E('p','운영진에게 받은 개인 코드를 입력하세요.'));
-  form(p,[['code','개인 코드','','password']],async v=>{
-    const m=v.code.trim().match(/^BW-([a-f0-9]{32})-([a-f0-9]{48})$/i);
-    if(!m)throw Error('개인 코드 형식을 확인하세요.');
-    await run(db.auth.signInWithPassword({email:m[1].toLowerCase()+'@beetle.invalid',password:m[2].toLowerCase()}));
-    await refresh();home();
+  let p=paper('개인 인증 코드 로그인');
+  form(p,[['code','개인 인증 코드','','password']],async v=>{
+    let m=v.code.trim().match(/^BW-([a-f0-9]{32})-([a-f0-9]{48})$/);
+    if(!m)throw Error('올바른 인증 코드를 입력하세요.');
+    await run(db.auth.signInWithPassword({
+      email:m[1]+'@beetle.invalid',
+      password:m[2]
+    }));
+    await refresh();
+    home();
   });
-  p.querySelector('button[type=submit]').textContent='로그인';
 }
-function issueCode(){
-  if(account?.role!=='admin')throw Error('최고 관리자 전용 기능입니다.');
-  const p=paper('개인 코드 발급');
-  p.append(E('p','새 계정을 생성합니다. 기존 회원에게 중복 발급하지 마세요. 발급된 코드는 비밀번호와 같으므로 해당 회원에게만 전달하세요.'));
-  form(p,[['owner_name','오너 닉네임'],['role','권한','pending',[['pending','승인 대기'],['detective','탐정'],['suspect','용의자']]]],async v=>{
-    const name=v.owner_name.trim();
-    if(!name||name.length>40)throw Error('닉네임은 1~40자로 입력하세요.');
-    if(!confirm(name+'님의 신규 계정을 발급할까요?'))return;
-    const data=await run(db.functions.invoke('dynamic-handler',{body:{action:'issue_code',owner_name:name,role:v.role}}));
-    if(data?.status!=='issued'||!data.code)throw Error('발급 결과를 확인할 수 없습니다.');
-    const result=paper('개인 코드 발급 완료');
-    result.append(E('p',name+' · '+roleNames[v.role]),E('p','이 화면을 닫기 전에 코드를 복사하세요.'));
-    const input=E('textarea');input.value=data.code;input.readOnly=true;input.style.width='100%';result.append(input,B('코드 복사',async()=>{try{await navigator.clipboard.writeText(input.value);$('msg').textContent='복사 완료';}catch{input.focus();input.select();input.setSelectionRange(0,input.value.length);$('msg').textContent='선택된 코드를 길게 눌러 복사하세요.';}}),B('추가 발급',issueCode),B('관리실로 돌아가기',admin));
-  });
-  p.querySelector('button[type=submit]').textContent='개인 코드 발급';
-}
-</script></body></html>
+
+const originalRefresh=refresh;
+refresh=async function(){
+  await originalRefresh();
+  if(account?.role==='admin'){
+    $('account').append(B('개인 코드 발급',issueMemberCode));
+  }
+  if(!user){
+    $('account').append(B('개인 코드 로그인',codeLogin));
+  }
+};
+guard(refresh)();
